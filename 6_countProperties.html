@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>countProperties</title>
+</head>
+<body>
+
+<h1>Count Properties</h1>
+<p id="output"></p>
+
+<script>
+    let book = {
+        title: "JavaScript",
+        author: "ABC",
+        pages: 250,
+        price: 500
+    };
+
+    let count = Object.keys(book).length;
+
+    document.getElementById("output").innerHTML = count;
+    console.log(count);
+</script>
+
+</body>
+</html>

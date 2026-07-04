@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>updateProperty</title>
+</head>
+<body>
+
+<h1>Update Property</h1>
+<p id="output"></p>
+
+<script>
+    let laptop = {
+        brand: "Dell",
+        price: 50000
+    };
+
+    laptop.price = 60000;
+
+    document.getElementById("output").innerHTML = JSON.stringify(laptop);
+    console.log(laptop);
+</script>
+
+</body>
+</html>

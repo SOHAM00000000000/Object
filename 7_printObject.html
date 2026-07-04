@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>printObject</title>
+</head>
+<body>
+
+<h1>Print Object</h1>
+<p id="output"></p>
+
+<script>
+    let mobile = {
+        brand: "Samsung",
+        model: "S24",
+        price: 70000
+    };
+
+    let result = "";
+
+    for (let key in mobile) {
+        result += key + " : " + mobile[key] + "<br>";
+        console.log(key + " : " + mobile[key]);
+    }
+
+    document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>

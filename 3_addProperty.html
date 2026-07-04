@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addProperty</title>
+</head>
+<body>
+
+<h1>Add Property</h1>
+<p id="output"></p>
+
+<script>
+    let person = {
+        name: "Rahul",
+        age: 25
+    };
+
+    person.city = "Kolhapur";
+
+    document.getElementById("output").innerHTML = JSON.stringify(person);
+    console.log(person);
+</script>
+
+</body>
+</html>

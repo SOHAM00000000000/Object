@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sumValues</title>
+</head>
+<body>
+
+<h1>Sum Numeric Values</h1>
+<p id="output"></p>
+
+<script>
+    let marks = {
+        Maths: 90,
+        Science: 80,
+        English: 85
+    };
+
+    let sum = 0;
+
+    for (let key in marks) {
+        sum += marks[key];
+    }
+
+    document.getElementById("output").innerHTML = "Total Marks = " + sum;
+    console.log("Total Marks =", sum);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>highestScore</title>
+</head>
+<body>
+
+<h1>Highest Score</h1>
+<p id="output"></p>
+
+<script>
+    let scores = {
+        Rahul: 85,
+        Amit: 92,
+        Priya: 88,
+        Sumit: 95
+    };
+
+    let highest = 0;
+    let student = "";
+
+    for (let key in scores) {
+        if (scores[key] > highest) {
+            highest = scores[key];
+            student = key;
+        }
+    }
+
+    let result = "Highest Score = " + highest + "<br>Student = " + student;
+
+    document.getElementById("output").innerHTML = result;
+    console.log(result);
+</script>
+
+</body>
+</html>
